@@ -13,11 +13,16 @@ namespace CrowRx.Data
         {
             foreach (KeyValuePair<Type, List<IManaged>> pair in _managedData)
             {
-                foreach (IManaged managed in pair.Value)
+                List<IManaged> managedData = pair.Value;
+                foreach (IManaged managed in managedData)
                 {
                     managed.Unsubscribe();
                 }
+
+                managedData.Clear();
             }
+
+            _managedData.Clear();
         }
 
         public static TTarget[] All<TTarget>() where TTarget : ITarget =>

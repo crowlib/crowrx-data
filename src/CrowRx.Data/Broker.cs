@@ -11,9 +11,12 @@ namespace CrowRx.Data
 
         public static void UnsubscribeAll()
         {
-            foreach (IManaged managed in _managedData.Values.SelectMany(managedData => managedData))
+            foreach (KeyValuePair<Type, List<IManaged>> pair in _managedData)
             {
-                managed.Unsubscribe();
+                foreach (IManaged managed in pair.Value)
+                {
+                    managed.Unsubscribe();
+                }
             }
         }
 

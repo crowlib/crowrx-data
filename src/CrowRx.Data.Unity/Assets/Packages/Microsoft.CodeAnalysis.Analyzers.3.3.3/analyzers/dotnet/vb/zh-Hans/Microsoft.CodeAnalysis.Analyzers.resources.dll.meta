@@ -23,7 +23,6 @@ PluginImporter:
         Exclude EmbeddedLinux: 0
         Exclude GameCoreScarlett: 0
         Exclude GameCoreXboxOne: 0
-        Exclude Kepler: 0
         Exclude Linux64: 0
         Exclude OSXUniversal: 0
         Exclude PS4: 0

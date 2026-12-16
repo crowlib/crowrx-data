@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: e88fd0e9ea2859145ab0200076ddb501
+guid: a70ce9d4ee4e58d4b9efb1e1c2bc2edb
 labels:
 - NuGetForUnity
 - RoslynAnalyzer
@@ -23,7 +23,6 @@ PluginImporter:
         Exclude EmbeddedLinux: 0
         Exclude GameCoreScarlett: 0
         Exclude GameCoreXboxOne: 0
-        Exclude Kepler: 0
         Exclude Linux64: 0
         Exclude OSXUniversal: 0
         Exclude PS4: 0
